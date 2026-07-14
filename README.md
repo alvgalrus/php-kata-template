@@ -1,13 +1,10 @@
-# Php kata template
+# PHP kata template
 
-This template is a basic skeleton to perform php katas, main focus in TDD and Testing in general.
+This template is a basic skeleton to perform PHP katas, main focus in TDD and testing in general.
 
-## Execute tests
+## Commands
 ```bash
-make tests
-```
-
-## Show php version
-```bash
-make version
+make tests            #Execute tests
+make version          #Show PHP version
+make composer <args>  #Run composer
 ```

@@ -6,6 +6,10 @@ phpunit := vendor/bin/phpunit --colors=always
 tests:
 	$(docker) php $(phpunit)
 
+.PHONY: demo
+demo:
+	$(docker) php php /app/demo.php
+
 .PHONY: version
 version:
 	$(docker) php --version
